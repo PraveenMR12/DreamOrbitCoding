@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Day 1 Java Basic.iml" filepath="$PROJECT_DIR$/.idea/Day 1 Java Basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ObjectsAndClassesDemo/ObjectsAndClassesDemo.iml" filepath="$PROJECT_DIR$/ObjectsAndClassesDemo/ObjectsAndClassesDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/VariablesDemo/VariablesDemo.iml" filepath="$PROJECT_DIR$/VariablesDemo/VariablesDemo.iml" />
+    </modules>
+  </component>
+</project>

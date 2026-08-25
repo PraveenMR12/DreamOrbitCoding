@@ -1,0 +1,219 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffe00e9c224, pid=9264, tid=8564
+#
+# JRE version: OpenJDK Runtime Environment Microsoft-8909545 (11.0.22+7) (build 11.0.22+7-LTS)
+# Java VM: OpenJDK 64-Bit Server VM Microsoft-8909545 (11.0.22+7-LTS, mixed mode, sharing, tiered, compressed oops, g1 gc, windows-amd64)
+# Problematic frame:
+# C  [cyjagent.dll+0xc224]
+#
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   https://github.com/microsoft/openjdk/issues
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2023.3.4\lib\idea_rt.jar=65163:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2023.3.4\bin -Dfile.encoding=UTF-8 -agentpath:C:\Program Files\Palo Alto Networks\Traps\cyjagent.dll ArrayListDemo
+
+Host: Intel(R) Core(TM) i3-7300 CPU @ 4.00GHz, 4 cores, 11G,  Windows 11 , 64 bit Build 22621 (10.0.22621.457)
+Time: Fri Mar  1 10:57:55 2024 India Standard Time elapsed time: 0.260475 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000018cb820d800):  JavaThread "Monitor Ctrl-Break" daemon [_thread_in_native, id=8564, stack(0x0000005873600000,0x0000005873700000)]
+
+Stack: [0x0000005873600000,0x0000005873700000],  sp=0x00000058736fc3d0,  free space=1008k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [cyjagent.dll+0xc224]
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+j  java.net.StandardSocketOptions.<clinit>()V+0 java.base@11.0.22
+v  ~StubRoutines::call_stub
+j  java.net.SocketImpl.<clinit>()V+0 java.base@11.0.22
+v  ~StubRoutines::call_stub
+j  java.net.Socket.setImpl()V+26 java.base@11.0.22
+j  java.net.Socket.<init>(Ljava/net/SocketAddress;Ljava/net/SocketAddress;Z)V+51 java.base@11.0.22
+j  java.net.Socket.<init>(Ljava/lang/String;I)V+34 java.base@11.0.22
+j  com.intellij.rt.execution.application.AppMainV2$1.run()V+10
+v  ~StubRoutines::call_stub
+
+siginfo: EXCEPTION_ACCESS_VIOLATION (0xc0000005), reading address 0x0000000000000000
+
+
+Register to memory mapping:
+
+RIP=0x00007ffe00e9c224 cyjagent.dll
+RAX=0x0 is NULL
+RBX=0x0000018cb820db48 points into unknown readable memory: 0x00007ffd7a3f0e80 | 80 0e 3f 7a fd 7f 00 00
+RCX=0x0 is NULL
+RDX=0x0000018c94879f30 points into unknown readable memory: 0x0000000000000000 | 00 00 00 00 00 00 00 00
+RSP=0x00000058736fc3d0 is pointing into the stack for thread: 0x0000018cb820d800
+RBP=0x0000018c9ea5f8d0 points into unknown readable memory: 0x0000018c9e9ba2a0 | a0 a2 9b 9e 8c 01 00 00
+RSI=0x0 is NULL
+RDI=0x0000018cb816ac90 points into unknown readable memory: 0x74656e2f6176616a | 6a 61 76 61 2f 6e 65 74
+R8 =0x0 is NULL
+R9 =0x0 is NULL
+R10=0x0 is NULL
+R11=0x0000000000000246 is an unknown value
+R12=0x0 is NULL
+R13=0x0000018cb80ba8d0 points into unknown readable memory: 0x0000000000000002 | 02 00 00 00 00 00 00 00
+R14=0x00000058736fc5d0 is pointing into the stack for thread: 0x0000018cb820d800
+R15=0x0 is NULL
+
+
+Registers:
+RAX=0x0000000000000000, RBX=0x0000018cb820db48, RCX=0x0000000000000000, RDX=0x0000018c94879f30
+RSP=0x00000058736fc3d0, RBP=0x0000018c9ea5f8d0, RSI=0x0000000000000000, RDI=0x0000018cb816ac90
+R8 =0x0000000000000000, R9 =0x0000000000000000, R10=0x0000000000000000, R11=0x0000000000000246
+R12=0x0000000000000000, R13=0x0000018cb80ba8d0, R14=0x00000058736fc5d0, R15=0x0000000000000000
+RIP=0x00007ffe00e9c224, EFLAGS=0x0000000000010202
+
+Top of Stack: (sp=0x00000058736fc3d0)
+0x00000058736fc3d0:   0000018cb820db48 0000000000000000
+0x00000058736fc3e0:   000000074d5abd68 00007ffd79d735fc
+0x00000058736fc3f0:   0000018cb820d800 0000018cb820d800
+0x00000058736fc400:   0000000000000000 0000018c9ea5f8d0
+0x00000058736fc410:   00000058736fc4a0 0000018cb8099460
+0x00000058736fc420:   0000018c942ec0f0 0000000000000000
+0x00000058736fc430:   0000000000000000 00007ffd79e5fd4d
+0x00000058736fc440:   0000018c942ec0f0 0000018cb820d800
+0x00000058736fc450:   0000018cb816ac90 0000000000000000
+0x00000058736fc460:   0000018cb816ac90 0000000000000000
+0x00000058736fc470:   0000018c0000011f 0000018cb816ab40
+0x00000058736fc480:   00000058736fc568 00000058736fc498
+0x00000058736fc490:   0000018c00000000 0000000000000000
+0x00000058736fc4a0:   0000018cb80ba8d0 0000018cb816a5a0
+0x00000058736fc4b0:   0000018cb816acb0 0000018cb8172588
+0x00000058736fc4c0:   00000000000083b0 0000018cb820d800 
+
+Instructions: (pc=0x00007ffe00e9c224)
+0x00007ffe00e9c124:   00 00 03 72 2d 44 8b ce 48 8d 05 dd df 01 00 ba
+0x00007ffe00e9c134:   2f 00 00 00 4e 8b 0c c8 48 8b 89 f0 02 00 00 4c
+0x00007ffe00e9c144:   8d 05 f6 de 01 00 e8 f1 4f ff ff 48 8b 0d 8a 38
+0x00007ffe00e9c154:   02 00 48 3b cb 74 68 f6 81 fc 02 00 00 10 74 5f
+0x00007ffe00e9c164:   80 b9 f9 02 00 00 02 72 56 4c 8b 8c 24 90 00 00
+0x00007ffe00e9c174:   00 4c 8d 05 c4 de 01 00 48 8b 89 f0 02 00 00 ba
+0x00007ffe00e9c184:   31 00 00 00 e8 b3 4f ff ff eb 34 49 8b 0f 4c 8b
+0x00007ffe00e9c194:   c3 48 8b d6 e8 d3 63 00 00 48 8b 84 24 b0 00 00
+0x00007ffe00e9c1a4:   00 89 18 48 8b 0d 0a 4c 02 00 4c 8b c6 33 d2 ff
+0x00007ffe00e9c1b4:   15 0f 50 01 00 eb 08 a8 02 75 04 c6 47 40 01 b8
+0x00007ffe00e9c1c4:   ff ff ff ff f0 0f c1 47 10 4c 8b b4 24 88 00 00
+0x00007ffe00e9c1d4:   00 83 f8 01 75 42 48 8b 4f 18 48 81 c1 70 01 00
+0x00007ffe00e9c1e4:   00 ff 15 bd 50 01 00 48 8b 0f 48 8b 47 08 48 89
+0x00007ffe00e9c1f4:   08 48 89 41 08 48 8b 4f 18 48 81 c1 70 01 00 00
+0x00007ffe00e9c204:   ff 15 a6 50 01 00 48 8b 0d a7 4b 02 00 4c 8b c7
+0x00007ffe00e9c214:   33 d2 ff 15 ac 4f 01 00 48 8b 4d 20 48 8b 55 10
+0x00007ffe00e9c224:   48 8b 01 48 8b 80 08 01 00 00 ff 15 ac 50 01 00
+0x00007ffe00e9c234:   85 c0 74 40 48 8b 0d a1 37 02 00 48 8d 15 9a 37
+0x00007ffe00e9c244:   02 00 48 3b ca 74 2d f6 81 fc 02 00 00 10 74 24
+0x00007ffe00e9c254:   80 b9 f9 02 00 00 03 72 1b 48 8b 89 f0 02 00 00
+0x00007ffe00e9c264:   4c 8d 05 d5 dd 01 00 ba 15 00 00 00 44 8b c8 e8
+0x00007ffe00e9c274:   08 4e ff ff 48 8b 6c 24 78 48 8b b4 24 80 00 00
+0x00007ffe00e9c284:   00 48 83 c4 50 41 5f 5f 5b c3 cc cc 40 57 48 83
+0x00007ffe00e9c294:   ec 30 f6 81 78 01 00 00 04 48 8b f9 0f 85 87 02
+0x00007ffe00e9c2a4:   00 00 48 89 5c 24 40 45 33 c9 48 89 6c 24 48 33
+0x00007ffe00e9c2b4:   d2 48 89 74 24 50 48 8b 71 20 45 8d 41 32 48 8b
+0x00007ffe00e9c2c4:   ce 48 8b 06 48 8b 40 08 ff 15 0e 50 01 00 48 8d
+0x00007ffe00e9c2d4:   2d 07 37 02 00 85 c0 74 37 48 8b 0d fc 36 02 00
+0x00007ffe00e9c2e4:   48 3b cd 74 2b f6 81 fc 02 00 00 10 74 22 80 b9
+0x00007ffe00e9c2f4:   f9 02 00 00 02 72 19 48 8b 89 f0 02 00 00 ba 11
+0x00007ffe00e9c304:   00 00 00 89 44 24 20 44 8d 4a 21 e8 7c dc ff ff
+0x00007ffe00e9c314:   48 8b 06 45 33 c9 33 d2 48 8b ce 48 8b 40 08 45 
+
+
+Stack slot to memory mapping:
+stack at sp + 0 slots: 0x0000018cb820db48 points into unknown readable memory: 0x00007ffd7a3f0e80 | 80 0e 3f 7a fd 7f 00 00
+stack at sp + 1 slots: 0x0 is NULL
+stack at sp + 2 slots: 0x000000074d5abd68 points into unknown readable memory: 0x0000003d4eac6901 | 01 69 ac 4e 3d 00 00 00
+stack at sp + 3 slots: 0x00007ffd79d735fc jvm.dll
+stack at sp + 4 slots: 0x0000018cb820d800 is a thread
+stack at sp + 5 slots: 0x0000018cb820d800 is a thread
+stack at sp + 6 slots: 0x0 is NULL
+stack at sp + 7 slots: 0x0000018c9ea5f8d0 points into unknown readable memory: 0x0000018c9e9ba2a0 | a0 a2 9b 9e 8c 01 00 00
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x0000018cb81c00c0, length=10, elements={
+0x0000018cb7f67800, 0x0000018cb7f6b000, 0x0000018cb7f63800, 0x0000018cb7f66800,
+0x0000018cb7f6c800, 0x0000018cb7f71000, 0x0000018cb7f80000, 0x0000018cb8096800,
+0x0000018cb80a8800, 0x0000018cb820d800
+}
+
+Java Threads: ( => current thread )
+  0x0000018cb7f67800 JavaThread "Reference Handler" daemon [_thread_blocked, id=7664, stack(0x0000005872c00000,0x0000005872d00000)]
+  0x0000018cb7f6b000 JavaThread "Finalizer" daemon [_thread_blocked, id=13224, stack(0x0000005872d00000,0x0000005872e00000)]
+  0x0000018cb7f63800 JavaThread "Attach Listener" daemon [_thread_blocked, id=6924, stack(0x0000005872f00000,0x0000005873000000)]
+  0x0000018cb7f66800 JavaThread "Service Thread" daemon [_thread_blocked, id=13104, stack(0x0000005873000000,0x0000005873100000)]
+  0x0000018cb7f6c800 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=7976, stack(0x0000005873100000,0x0000005873200000)]
+  0x0000018cb7f71000 JavaThread "C1 CompilerThread0" daemon [_thread_blocked, id=12636, stack(0x0000005873200000,0x0000005873300000)]
+  0x0000018cb7f80000 JavaThread "Sweeper thread" daemon [_thread_blocked, id=13256, stack(0x0000005873300000,0x0000005873400000)]
+  0x0000018cb8096800 JavaThread "Common-Cleaner" daemon [_thread_blocked, id=12212, stack(0x0000005873400000,0x0000005873500000)]
+  0x0000018cb80a8800 JavaThread "C2 CompilerThread1" daemon [_thread_blocked, id=1444, stack(0x0000005873500000,0x0000005873600000)]
+=>0x0000018cb820d800 JavaThread "Monitor Ctrl-Break" daemon [_thread_in_native, id=8564, stack(0x0000005873600000,0x0000005873700000)]
+
+Other Threads:
+  0x0000018cb7f57000 VMThread "VM Thread" [stack: 0x0000005872b00000,0x0000005872c00000] [id=2976] _threads_hazard_ptr=0x0000018cb81c00c0
+  0x0000018c948a1800 GCTaskThread "GC Thread#0" [stack: 0x0000005872600000,0x0000005872700000] [id=7968]
+  0x0000018c948e7000 ConcurrentGCThread "G1 Main Marker" [stack: 0x0000005872700000,0x0000005872800000] [id=10116]
+  0x0000018c948e9800 ConcurrentGCThread "G1 Conc#0" [stack: 0x0000005872800000,0x0000005872900000] [id=5924]
+  0x0000018cb75cc800 ConcurrentGCThread "G1 Refine#0" [stack: 0x0000005872900000,0x0000005872a00000] [id=7184]
+  0x0000018cb75cf800 ConcurrentGCThread "G1 Young RemSet Sampling" [stack: 0x0000005872a00000,0x0000005872b00000] [id=7812]
+
+Threads with active compile tasks:
+
+VM state:at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000018c94884dd0] Threads_lock - owner thread: 0x0000018cb7f57000
+[0x0000018c94885c70] Heap_lock - owner thread: 0x0000018c94889000
+
+Heap address: 0x0000000741600000, size: 3050 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+Narrow klass base: 0x0000000800000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000840000000
+
+Heap:
+ garbage-first heap   total 196608K, used 2048K [0x0000000741600000, 0x0000000800000000)
+  region size 1024K, 3 young (3072K), 0 survivors (0K)
+ Metaspace       used 792K, capacity 4599K, committed 4864K, reserved 1056768K
+  class space    used 62K, capacity 402K, committed 512K, reserved 1048576K
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, A=archive, TAMS=top-at-mark-start (previous, next)
+|   0|0x0000000741600000, 0x0000000741600000, 0x0000000741700000|  0%| F|  |TAMS 0x0000000741600000, 0x0000000741600000| Untracked 
+|   1|0x0000000741700000, 0x0000000741700000, 0x0000000741800000|  0%| F|  |TAMS 0x0000000741700000, 0x0000000741700000| Untracked 
+|   2|0x0000000741800000, 0x0000000741800000, 0x0000000741900000|  0%| F|  |TAMS 0x0000000741800000, 0x0000000741800000| Untracked 
+|   3|0x0000000741900000, 0x0000000741900000, 0x0000000741a00000|  0%| F|  |TAMS 0x0000000741900000, 0x0000000741900000| Untracked 
+|   4|0x0000000741a00000, 0x0000000741a00000, 0x0000000741b00000|  0%| F|  |TAMS 0x0000000741a00000, 0x0000000741a00000| Untracked 
+|   5|0x0000000741b00000, 0x0000000741b00000, 0x0000000741c00000|  0%| F|  |TAMS 0x0000000741b00000, 0x0000000741b00000| Untracked 
+|   6|0x0000000741c00000, 0x0000000741c00000, 0x0000000741d00000|  0%| F|  |TAMS 0x0000000741c00000, 0x0000000741c00000| Untracked 
+|   7|0x0000000741d00000, 0x0000000741d00000, 0x0000000741e00000|  0%| F|  |TAMS 0x0000000741d00000, 0x0000000741d00000| Untracked 
+|   8|0x0000000741e00000, 0x0000000741e00000, 0x0000000741f00000|  0%| F|  |TAMS 0x0000000741e00000, 0x0000000741e00000| Untracked 
+|   9|0x0000000741f00000, 0x0000000741f00000, 0x0000000742000000|  0%| F|  |TAMS 0x0000000741f00000, 0x0000000741f00000| Untracked 
+|  10|0x0000000742000000, 0x0000000742000000, 0x0000000742100000|  0%| F|  |TAMS 0x0000000742000000, 0x0000000742000000| Untracked 
+|  11|0x0000000742100000, 0x0000000742100000, 0x0000000742200000|  0%| F|  |TAMS 0x0000000742100000, 0x0000000742100000| Untracked 
+|  12|0x0000000742200000, 0x0000000742200000, 0x0000000742300000|  0%| F|  |TAMS 0x0000000742200000, 0x0000000742200000| Untracked 
+|  13|0x0000000742300000, 0x0000000742300000, 0x0000000742400000|  0%| F|  |TAMS 0x0000000742300000, 0x0000000742300000| Untracked 
+|  14|0x0000000742400000, 0x0000000742400000, 0x0000000742500000|  0%| F|  |TAMS 0x0000000742400000, 0x0000000742400000| Untracked 
+|  15|0x0000000742500000, 0x0000000742500000, 0x0000000742600000|  0%| F|  |TAMS 0x0000000742500000, 0x0000000742500000| Untracked 
+|  16|0x0000000742600000, 0x0000000742600000, 0x0000000742700000|  0%| F|  |TAMS 0x0000000742600000, 0x0000000742600000| Untracked 
+|  17|0x0000000742700000, 0x0000000742700000, 0x0000000742800000|  0%| F|  |TAMS 0x0000000742700000, 0x0000000742700000| Untracked 
+|  18|0x0000000742800000, 0x0000000742800000, 0x0000000742900000|  0%| F|  |TAMS 0x0000000742800000, 0x0000000742800000| Untracked 
+|  19|0x0000000742900000, 0x0000000742900000, 0x0000000742a00000|  0%| F|  |TAMS 0x0000000742900000, 0x0000000742900000| Untracked 
+|  20|0x0000000742a00000, 0x0000000742a00000, 0x0000000742b00000|  0%| F|  |TAMS 0x0000000742a00000, 0x0000000742a00000| Untracked 
+|  21|0x0000000742b00000, 0x0000000742b00000, 0x0000000742c00000|  0%| F|  |TAMS 0x0000000742b00000, 0x0000000742b00000| Untracked 
+|  22|0x0000000742c00000, 0x0000000742c00000, 0x0000000742d00000|  0%| F|  |TAMS 0x0000000742c00000, 0x0000000742c00000| Untracked 
+|  23|0x0000000742d00000, 0x0000000742d00000, 0x0000000742e00000|  0%| F|  |TAMS 0x0000000742d00000, 0x0000000742d00000| Untracked 
+|  24|0x0000000742e00000, 0x0000000742e00000, 0x0000000742f00000|  0%| F|  |TAMS 0x0000000742e00000, 0x0000000742e00000| Untracked 
+|  25|0x0000000742f00000, 0x0000000742f00000, 0x0000000743000000|  0%| F|  |TAMS 0x0000000742f00000, 0x0000000742f00000| Untracked 
+|  26|0x0000000743000000, 0x0000000743000000, 0x0000000743100000|  0%| F|  |TAMS 0x0000000743000000, 0x0000000743000000| Untracked 
+|  27|0x0000000743100000, 0x0000000743100000, 0x0000000743200000|  0%| F|  |TAMS 0x0000000743100000, 0x0000000743100000| Untracked 
+|  28|0x0000000743200000, 0x0000000743200000, 0x0000000743300000|  0%| F|  |TAMS 0x0000000743200000, 0x0000000743200000| Untracked 
+|  29|0x0000000743300000, 0x0000000743300000, 0x0000000743400000|  0%| F|  |TAMS 0x0000000743300000, 0x0000000743300000| Untracked 
+|  30|0x0000000743400000, 0x0000000743400000, 0x0000000743500000|  0%| F|  |TAMS 0x0000000743400000, 0x0000000743400000| Untracked 
+|  31|0x0000000743500000, 0x0000000743500000, 0x0000000743600000|  0%| F|  |TAMS 0x0000000743500000, 0x0000000743500000| Untracked 
+|  32|0x0000000743600000, 0x0000000743600000, 0x0000000743700000|  0%| F
