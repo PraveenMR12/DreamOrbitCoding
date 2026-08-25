@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e377cce0-515c-410f-b3e6-2753633f9633" name="Changes" comment="FirstCommit" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="897" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/Day 11 Collection Review Questions/AddressBook" value="Home" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;PraveenMR12&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/PraveenMR12/DreamOrbitCoding.git",
+    "accountId": "10d5b32a-e7a0-48f6-abfc-e2a8aa6630f2"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2621029913369606" />
+      <entry key="MS500" value="2.67026580603902" />
+      <entry key="S2" value="3.5771896154537033" />
+      <entry key="S5" value="3.8218795274564625" />
+      <entry key="S10" value="3.9093616496703008" />
+      <entry key="S30" value="3.9694295049549972" />
+      <entry key="S60" value="3.98720274989552" />
+      <entry key="M2" value="4.16944388561547" />
+      <entry key="M5" value="6.317020539333517" />
+      <entry key="M10" value="9.486207268449316" />
+      <entry key="M15" value="11.313270130819522" />
+      <entry key="M30" value="13.749896879599488" />
+      <entry key="H1" value="15.258094236161195" />
+      <entry key="H2" value="16.116308453509294" />
+      <entry key="H4" value="17.414578856177044" />
+      <entry key="D1" value="39.4261489173257" />
+      <entry key="W1" value="60.26837744391337" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="9.767158439537016E-201" />
+      <entry key="M5" value="1.8838602909615498E-80" />
+      <entry key="M10" value="2.8948564656312445E-40" />
+      <entry key="M15" value="7.391988047864651E-27" />
+      <entry key="M30" value="1.911296316110596E-13" />
+      <entry key="H1" value="9.762010224576222E-7" />
+      <entry key="H2" value="0.0022085408505134086" />
+      <entry key="H4" value="0.10511356573317442" />
+      <entry key="D1" value="4.572327301589811" />
+      <entry key="W1" value="17.0336311289175" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2171267282491853" />
+      <entry key="MS500" value="2.645872317002729" />
+      <entry key="S2" value="3.5682015871175956" />
+      <entry key="S5" value="3.817959713645792" />
+      <entry key="S10" value="3.907343174240516" />
+      <entry key="S30" value="3.9687432225122925" />
+      <entry key="S60" value="3.9868575815294807" />
+      <entry key="M2" value="4.1692611970322515" />
+      <entry key="M5" value="6.316902920006655" />
+      <entry key="M10" value="9.486116507409557" />
+      <entry key="M15" value="11.31319747437093" />
+      <entry key="M30" value="13.749852496554373" />
+      <entry key="H1" value="15.258070537094959" />
+      <entry key="H2" value="16.118502630129857" />
+      <entry key="H4" value="17.519654179079417" />
+      <entry key="D1" value="43.99831355151943" />
+      <entry key="W1" value="77.30194764189952" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3HtFUaVWT2IR3p4pCqVxNIqYWT1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.EmployeeDemo.executor": "Run",
+    "Application.StaticBlocks.executor": "Run",
+    "Application.VariablesDemo.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "Home",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e377cce0-515c-410f-b3e6-2753633f9633" name="Changes" comment="" />
+      <created>1786679478020</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786679478020</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <ignored-roots>
+      <path value="$PROJECT_DIR$/Day 11 Collection Review Questions/AddressBook" />
+    </ignored-roots>
+    <MESSAGE value="FirstCommit" />
+    <option name="LAST_COMMIT_MESSAGE" value="FirstCommit" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

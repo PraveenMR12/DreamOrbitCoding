@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<link rel="stylesheet" type="text/css"  th:href="@{/css/findUserPage.css}" />
+<script type="text/javascript" th:src="@{/JS/userPage.js}"></script>
+</head>
+<body >
+
+
+<h1>Find User</h1>
+<div>
+<button class="but" th:onclick="showSingleUserForm()">Find single User</button></a> 
+</div>
+<div>
+<button class="but" th:onclick="showAllUsersDiv()">Find all User</button></a> 
+</div>
+
+<div id="form" class="formcont">
+	<div id="singleUser" >
+		<form action="/user/home/getUser" method="post">
+		<label>Enter email:</label>
+		<input type="email" name="email"/>
+		<button type="submit">Find</button>
+		</form>
+	</div>
+	
+	
+</div>
+<div>
+	
+</div>
+<div  class="tablecont">
+	<div id="singleUser">
+	<table th:unless="${user==null}">
+			<tr>
+				<th>name</th>
+				<th>email</th>
+				<th>phoneNumber</th>
+			</tr>
+			<tr th:each="user: ${user}">
+				<td th:text="${user.fullName}"></td>
+				<td th:text="${user.email}"></td>
+				<td th:text="${user.phoneNumber}"></td>
+			</tr>
+		</table>
+		</div>
+		<div id="allUsersDiv">
+		<table th:unless="${users==null}" >
+			<tr>
+				<th>name</th>
+				<th>email</th>
+				<th>phoneNumber</th>
+			</tr>
+			<tr th:each="user: ${users}">
+				<td th:text="${user.fullName}"></td>
+				<td th:text="${user.email}"></td>
+				<td th:text="${user.phoneNumber}"></td>
+			</tr>
+		</table>
+	</div>
+</div>
+
+</body>
+</html>
