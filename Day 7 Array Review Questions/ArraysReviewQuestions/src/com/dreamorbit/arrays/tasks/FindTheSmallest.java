@@ -12,6 +12,7 @@ public class FindTheSmallest {
             arr[i] = sc.nextInt();
         }
         System.out.println("smallest value in the array is :"+smallestValue(arr));
+        sc.close();
     }
 
     private static int smallestValue(int[] arr) {
