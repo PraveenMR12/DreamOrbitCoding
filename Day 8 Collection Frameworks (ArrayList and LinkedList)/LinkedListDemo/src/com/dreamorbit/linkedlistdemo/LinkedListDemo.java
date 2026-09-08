@@ -38,7 +38,7 @@ public class LinkedListDemo {
         list.offerFirst(2);
         list.offer(2);
 
-        //Using Peek
+        //Using Peek : Stack method (Push and Pop)
         System.out.println("getting first element: "+list.peek());
 
         list.offerFirst(2);
@@ -48,6 +48,7 @@ public class LinkedListDemo {
         System.out.println(list.poll());
         System.out.println("Using poll: "+ list);
 
+//        Stack method (Push and Pop)
         list.pop();
         System.out.println("After POP:\n"+list);
         list.push(10);

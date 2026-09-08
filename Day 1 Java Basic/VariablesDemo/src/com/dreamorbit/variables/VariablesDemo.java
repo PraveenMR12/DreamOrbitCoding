@@ -21,6 +21,8 @@ public class VariablesDemo {
                 floatingVariable+"\n double: "+
                 doubleVariable);
 
+
+
         System.out.println("\nNon-Primitive Datatypes");
         String stringVariable = "One String";
         int[] arrayVariable = {1,2,3,4,5,6,7,8,9};

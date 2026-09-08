@@ -69,6 +69,8 @@ public class EmployeeController {
     public void sortingUsingLambda(){
         Comparator<Employee> employeeComparator1 = (o1, o2) -> Long.compare(o1.getPhoneNumber(),o2.getPhoneNumber());
         employees.sort(employeeComparator1);
+//        Comparator<Employee> empComp = (x,y) -> Long.compare(x.getPhoneNumber(),y.getPhoneNumber());
+
     }
     public void findEmployeeByName(){
         System.out.println("Enter the name");
@@ -77,6 +79,7 @@ public class EmployeeController {
             if(emp.getName().equals(name)){
                 System.out.println(emp);
             }
+
         }
     }
     public void sortingUsingStream(){
