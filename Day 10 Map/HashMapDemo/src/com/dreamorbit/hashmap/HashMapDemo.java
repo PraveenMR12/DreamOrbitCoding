@@ -9,6 +9,7 @@ public class HashMapDemo {
         hashMap.putIfAbsent(8,"eight");
         Map<Integer, String> anotherMap = new HashMap<>(Map.of(2,"two", 3, "three", 4, "four", 5, "five", 6, "six"));
         hashMap.putAll(anotherMap);
+        hashMap.putIfAbsent(18,"eight");
         hashMap.put(9, "nine");
         System.out.println(hashMap);
 
